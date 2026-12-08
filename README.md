@@ -2,7 +2,7 @@
 
 > **Disiplin. Kreasi. Prestasi.**
 
-Situs resmi SMAN 68 Jakarta — Next.js 16 (App Router) + React 19 + TypeScript, dengan
+Situs buatan siswa untuk SMAN 68 Jakarta — Next.js 16 (App Router) + React 19 + TypeScript, dengan
 content publik yang sepenuhnya berasal dari database, dashboard tiga peran, dan mode
 aksesibilitas yang benar-benar mengubah tampilan serta perilaku aplikasi.
 
